@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8">
+    <title>الاسعار</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+    
+    <!-- Google Web Fonts -->
+  
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">  
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/style1.css" rel="stylesheet">
+</head>
+
+<body>
+ <!-- Spinner Start -->
+<div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+  <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+</div>
+<!-- Spinner End -->
+
+
+<!-- Topbar Start -->
+<div class="container-fluid bg-dark text-light px-0 py-2">
+  <div class="row gx-0 d-none d-lg-flex">
+      <div class="col-lg-7 px-5 text-start">
+          <div class="h-100 d-inline-flex align-items-center me-4">
+              <span class="fa fa-phone-alt me-2"></span>
+              <span>+012 345 6789</span>
+          </div>
+          <div class="h-100 d-inline-flex align-items-center">
+              <span class="far fa-envelope me-2"></span>
+              <span>info@example.com</span>
+          </div>
+      </div>
+      <div class="col-lg-5 px-5 text-end">
+          <div class="h-100 d-inline-flex align-items-center mx-n2">
+              <span>Follow Us:</span>
+              <a class="btn btn-link text-light" href=""><i class="fab fa-facebook-f"></i></a>
+              <a class="btn btn-link text-light" href=""><i class="fab fa-twitter"></i></a>
+              <a class="btn btn-link text-light" href=""><i class="fab fa-linkedin-in"></i></a>
+              <a class="btn btn-link text-light" href=""><i class="fab fa-instagram"></i></a>
+          </div>
+      </div>
+  </div>
+    </div>
+    <!-- Spinner End -->
+
+
+ 
+
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0">
+      <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+        <img id="logo" class="pull-right" src="assets/img/WhatsApp_Image_2023-02-06_at_10.31.40_PM-removebg-preview.png" style="vertical-align:middle;height:180px ;width: 180px;margin-top: 20px;">
+      </a>
+      <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+          <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+          <div class="navbar-nav ms-auto p-4 p-lg-0">
+              <a href="about.html" class="nav-item nav-link active">خريطة الموقع</a>
+              <a href="service.html" class="nav-item nav-link">الأسعار</a>
+              
+              
+              <div class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" >أنشطة</a>
+                  <div class="dropdown-menu bg-white m-0">
+                      <li class="dropdown" ><a href="#"><span >الرياضات</span></a>
+                          <ul>
+                            <li><a href="tenisscoaching.html"  >تدريب التنس</a></li>
+                            <li><a href="swimCoaching.html">تدريب السباحة</a></li>
+                            <li><a href="sportCoaching.html">تدريب الرياضة</a></li>
+                          </ul>
+                        <li class="dropdown"><a href="#"><span  >التنظيف</span> </a>
+                          <ul>
+                            <li><a href="windowsClean.html">تنظيف الشبابيك</a></li>
+                            <li><a href="carptCleaning.html">تنظيف السجاد</a></li>
+                            <li><a href="tileCleaning.html">تنظيف البلاط</a></li>
+                          </ul>
+                        
+                          <li class="dropdown"><a href="#"><span  >السيارات</span> </i></a>
+                            <ul>
+                              <li><a href="#">غسيل السيارات وتنظيفها</a></li>
+                              <li><a href="truckCleaning.html">غسيل الشاحنات</a></li>
+                            
+                            </ul>
+                            <li class="dropdown"><a href="#"><span >التعليم</span></i></a>
+                              <ul>
+                                <li><a href="child.html">مجالسة الاطفال</a></li>
+                                <li><a href="lesson.html">دروس خصوصية</a></li>
+                             </ul>
+                             </li>
+            
+                      </ul>
+                  </div>
+              </div>
+              <a href="login.php" class="nav-item nav-link bg-success p-2 m-2 text-white" style="border-radius:5px ;">تسجيل الدخول</a>
+              <a href="freeTtial.php" class="nav-item nav-link border border-success border-2 p-2 m-2" style="border-radius: 5px;">تجربة مجانية</a>
+          </div>
+      </div>
+    </nav>
+<!--end nav-->
+  
+
+<!-- Elhaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaam -->
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container text-center py-5">
+            <h1 class="display-3 text-white mb-4 animated slideInDown">الأسعار</h1>
+           <p class="mb-4 animated slideInDown"> " جرب مجاناً الآن . اختر خطتك لاحقاً "</p>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+
+<div class="content1">
+   
+       
+        <table style="width:80%;" data-wow-delay="0.1s" >
+            <tr class="colomn1">
+                <th class="monthly">شهرياً  </th> 
+                <th class="work">بدايةً لأصحاب الأعمال <br> " مستخدمان : مشرف واحد وعامل "<br>" 36.25$ شهرياً "</th>
+                <th class="group">أنشئت لفرق العمل <br>" 6$  لكل عامل  واحد شهرياً "<br> " 60$  لكل مشرف شهرياً "</th>
+                <th class="shareka">شركة كبرى <br> لفرق كبيرة </th>
+             
+            </tr>
+            <tr class="mstakhdem">
+                <td>المستخدمون</td>
+                <td> 2 مستخدم   </td>
+                <td>غير محدود </td>
+                <td>غير محدود </td>
+            </tr>
+            <tr>
+              <td>حجوزات غير محدودة</td>
+              <td > ✔️ </td>
+              <td > ✔️ </td>
+              <td > ✔️ </td>
+            </tr>
+            <tr class="fawater">
+                <td >الفواتير</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td> 
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td>الإدارة القيادية</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr class="estefsar">
+                <td >استفسارات العملاء</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td>جدولة المواعيد </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr class="manage1">
+                <td >إدارة الوظائف</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>     
+           
+              </tr>
+              <tr>
+                <td>إدارة المشاريع</td>
+                <td> ✔️ </td>
+                <td> ✔️ </td>
+                <td> ✔️ </td>
+              </tr>
+              
+              <tr class="gps">
+                <td >توجيه GPS</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td>إدارة العاملين الميدانيين</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+
+              <tr class="ttbeq">
+                <td >تطبيق العامل الميداني وإشعارات الدفع</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td>قاعدة بيانات العمال الميدانيين </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr class="manage2">
+                <td >إدارة الإرسال</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️  </td> 
+               
+              </tr>
+
+              <tr>
+                <td>تتبع الوقت </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+
+              <tr class="msg">
+                <td >رسائل البريد الإلكتروني الآلية</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td>التسعير الآلي</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr class="fawateer">
+                <td > الفواتير الآلية</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td> قاعدة بيانات العملاء</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr class="db">
+                <td > استيراد/تصدير البيانات</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td> أذونات المستخدم</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr class="manage3">
+                <td > إدارة الملاحظات والمراجعات</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td> تذكير بحجز العميل</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr class="works">
+                <td > إخطارات وتنبيهات العمل الميداني</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td> تتبع تاريخ الخدمة </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr class="shortmsg">
+                <td > إرسال الرسائل القصيرة</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td> طلبات العمل</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr class="door">
+                <td >بوابة العملاء</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td> النماذج وقوائم المراجعة</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+
+              <tr class="call">
+                <td > انقر للاتصال </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+              <tr>
+                <td>التوقيع الإلكتروني</td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+                <td > ✔️ </td>
+              </tr>
+
+
+          </table>
+
+<a href="#" class="btn1"> جرب مجاناً الآن</a>
+
+<br> <br> 
+<div class="qestion">
+    <h3 class="titleq"> ♦ أسئلة وأجوبة عن التسعير . </h3>
+    <!-- <style type='text/css'>
+    #service-c{background:#7f9b53;border:1px solid #222;border-radius:50px;color:#fff;cursor:pointer;padding:10px}
+    #service-c:hover{color:burlywood;background:#461220}
+    </style>
+    <center>
+    <button id="service-c" onclick="if(document.getElementById('show-hide') .style.display=='none') {document.getElementById('show-hide') .style.display=''}
+    else{document.getElementById('show-hide') .style.display='none'}" type="button"> + </button>
+    </center> -->
+    
+    <p class="q1"> ♦ هل أغصان متوفر في فلسطين ومصر والإمارات العربية المتحدة وغيرها ؟ </p>
+    <p class="q11"> بالتأكيد متاح لجميع الدول العربية دون اسثناء, بما في ذلك فلسطين ومصر والولايات المتحدة العربية و لبنان وسوريا وغيرها من الدول الاخرى</p>
+     
+    <p class="q2"> ♦ هل أحتاج إلى إدخال تفاصيل بطاقتي الائتمانية لبدء التجربة؟</p>
+    <p class="q22">لا ، ليست هناك حاجة لبطاقة ائتمان للبدء. سيكون أمامك 14 يومًا لإعداد حسابك قبل طلب تفاصيل بطاقة الائتمان.</p>
+
+    <p class="q3"> ♦ هل أحتاج إلى تحديد خطة قبل بدء التجربة؟ </p>
+    <p class="q33"> لا ، لست بحاجة إلى تحديد خطة بعد. أثناء التجربة ، يمكنك اختبار جميع الميزات وتطبيق العامل الميداني.
+<br> الشيء الوحيد الذي لن تتمكن من الوصول إليه هو التطبيق الموجه للعملاء ذي العلامة التجارية ، حيث يتطلب ذلك تحديد خطة الشركة ويتطلب وقت الإعداد.
+    </p>
+
+
+    <p class="q4">♦ ماذا لو تغير حجم فريقي؟ </p>
+    <p class="q44"> قد يتغير حجم فريقك بمرور الوقت أو حتى بشكل متكرر.<br>
+        تدفع مقابل عدد المستخدمين لديك. ، فستتم محاسبتك شهريًا على عدد المستخدمين في حسابك كل شهر.
+
+    </p>
+
+    <p class="q5"> ♦ هل يمكنني الحصول على عدة حسابات مشرف؟</p>
+    <p class="q55">نعم ، إذا حددت إما الخطة المنشأة أو خطة الشركة ، فيمكنك إضافة عدد غير محدود من حسابات المسؤول بالإضافة إلى حسابات العاملين الميدانيين.
+    </p>
+
+    <p class="q6">♦ ما هو تسعير خطة الشركات؟</p>
+    <p class="q66"> 
+      يتمثل الاختلاف الرئيسي بين خطة الشركة والخطط الأخرى في أن أغصان ستنشئ تطبيقًا يواجه العملاء يحمل علامة تجارية باسم عملك  ومخصص  <br>بالكامل ليناسب علامتك التجارية (الألوان والشعارات وما إلى ذلك). سيكون تطبيقك متاحًا في  Apple App Store و Google Play Store<br> حتى يتمكن عملاؤك من تنزيله واستخدام يعد امتلاك تطبيقك الخاص طريقة رائعة للتميز عن عملائك والاحتفاظ بهم.
+
+يعتمد تسعير الخطة على متغيرات<br> مثل حجم فريقك وحجم الحجز والميزات التي تحتاجها للتطبيق وأي تخصيص إضافي مطلوب.
+</p>
+
+
+
+
+</div>
+
+
+<div id="show-hide" style="display: none;">
+
+    بالتأكيد ، OctopusPro متاح لجميع البلدان دون استثناء ، بما في ذلك المملكة المتحدة والولايات المتحدة وكندا وجنوب إفريقيا وأستراليا ونيوزيلندا وسنغافورة وماليزيا والإمارات العربية المتحدة وألمانيا وهولندا وجميع البلدان الأخرى.
+</div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+  
+
+   
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/parallax/parallax.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+<footer class="siteFooter">
+  <div  class="copyright-pro"> 
+    <div style="font-size: 12px;  font-family: 'Martel Sans'; padding-bottom: 5px;">
+        <a style="margin-right: 30px;" href="TermOfUse.html">شروط الاستخدام</a>
+    <a style="margin-right: 30px;" href="privcy1.html">سياسة العرض</a>
+    <a style="margin-right: 30px;" href="deatal.html">تفاصيل العرض</a>
+    <div class="widthcopyright-pro">جميع حقوق المحفوظة2022 .طور بواسطة أغصان </div>
+    
+    
+    </div>
+  </div>
+
+</footer>
+
+</html>

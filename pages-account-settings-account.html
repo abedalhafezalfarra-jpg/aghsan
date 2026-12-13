@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html
+  lang="ar"
+  class="light-style layout-menu-fixed"
+  dir="rtl"
+  data-theme="theme-default"
+  data-assets-path="../assets/"
+  data-template="vertical-menu-template-free"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0"
+    />
+    <title>إدارة الموظفين - أغصان</title>
+
+    <meta name="description" content="" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../assets/img/favicon/favicon.ico" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="../assets/vendor/fonts/boxicons.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <!-- Core CSS -->
+    <link rel="stylesheet" href="../assets/vendor/css/core.css" class="template-customizer-core-css" />
+    <link rel="stylesheet" href="../assets/vendor/css/theme-default.css" class="template-customizer-theme-css" />
+    <link rel="stylesheet" href="../assets/css/demo.css" />
+
+    <!-- Vendors CSS -->
+    <link rel="stylesheet" href="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+    <link rel="stylesheet" href="../assets/vendor/libs/apex-charts/apex-charts.css" />
+
+    <!-- Helpers -->
+    <script src="../assets/vendor/js/helpers.js"></script>
+    <script src="../assets/js/config.js"></script>
+
+    <!-- jQuery مرة واحدة فقط قبل الأكواد التي تعتمد عليه -->
+    <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+  </head>
+
+  <body>
+    <style>
+      body {
+        font-family: system-ui !important;
+      }
+      aside#layout-menu {
+        right: 0;
+      }
+      .layout-page {
+        margin-right: 290px;
+        margin-left: 0;
+        width: 266px;
+        padding-left: 40px !important;
+        margin-top: -12px !important;
+      }
+      .text-muted {
+        --bs-text-opacity: 1;
+        font-size: larger;
+        font-weight: bold !important;
+        color: #00000099 !important;
+        margin-right: 28px;
+      }
+      h4 {
+        font-size: 1.2rem;
+        color: #000000b5;
+        font-weight: 600;
+      }
+      a.Dashboard2 {
+        color: black;
+        margin-top: 9px;
+        font-size: 18px;
+        font-weight: 700;
+        margin-right: 8px;
+        cursor: pointer;
+      }
+      a.Dashboard2:hover {
+        color: #00000080;
+      }
+      nav#layout-navbar {
+        width: 1017px;
+        height: 100px;
+        margin-right: -5px;
+      }
+      img, svg {
+        vertical-align: middle;
+      }
+      .bg-menu-theme {
+        background-color: rgb(221, 233, 213) !important;
+        color: #697a8d;
+      }
+      img.logo1 {
+        width: 186px;
+        position: fixed;
+        margin-top: 18px;
+      }
+      a#admin1 {
+        margin-top: 37px;
+        margin-right: 26px;
+        font-weight: 600;
+        padding-bottom: 23px;
+      }
+      #admin1::after {
+        right: 9rem !important;
+        transform: translateY(-170%) rotate(131deg);
+      }
+      .bg-menu-theme .menu-link,
+      .bg-menu-theme .menu-horizontal-prev,
+      .bg-menu-theme .menu-horizontal-next {
+        color: #1b1b1b;
+      }
+      .bg-menu-theme .menu-inner > .menu-item.active > .menu-link {
+        color: #1a1b1a !important;
+        background-color: #b4d6bd !important;
+      }
+      .btn-primary {
+        color: #3a3838;
+        background-color: #dde9d5;
+        border-color: #767676;
+        box-shadow: 0 0.125rem 0.25rem 0 rgb(105 108 255 / 40%);
+        width: 225px;
+        margin-right: 17px;
+      }
+      .btn-primary:hover {
+        border: none;
+        background-color: #dde9d5;
+        color: black;
+      }
+      .nav > li > a i {
+        margin-right: 6px;
+      }
+      .fa {
+        display: inline-block;
+        font: normal normal normal 14px/1 FontAwesome;
+        font-size: inherit;
+        text-rendering: auto;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      i.fa.fa-user {
+        padding-left: 6px;
+        margin-right: 13px;
+      }
+      i.fa.fa-calendar {
+        padding-left: 6px;
+        margin-right: 30px;
+      }
+      i#worker {
+        margin-right: 30px;
+      }
+      i.fa.fa-envelope {
+        padding-left: 6px;
+        margin-right: 9px;
+      }
+      i.fa.fa-cog {
+        padding-left: 6px;
+        margin-right: 12px;
+      }
+      .tab {
+        overflow: hidden;
+      }
+      .tab button {
+        float: left;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        padding: 14px 16px;
+        transition: 0.3s;
+        font-size: 17px;
+      }
+      .tab button:hover {
+        background-color: #ddd;
+      }
+      .tab button.active {
+        background-color: #ccc;
+      }
+      .tabcontent {
+        display: none;
+        padding: 6px 12px;
+        border-top: none;
+        margin-right: 51px;
+        margin-top: 21px;
+      }
+      button#myBtn {
+        border: none;
+        background-color: #dde9d5;
+      }
+      button#myBtn:hover {
+        border: none;
+        background-color: #dde9d5;
+      }
+      span.fa.fa-plus.hidden-sm.hidden-xs {
+        color: black;
+      }
+      .worker {
+        margin-top: -70px;
+        padding-bottom: 57px;
+        margin-right: 754px;
+      }
+      .fieldworker {
+        padding-left: 18px;
+        padding-top: 10px;
+        padding-right: 27px;
+        padding-bottom: 11px;
+        text-align: center;
+        border-radius: 5px;
+        background: #dde9d5;
+        border-color: darkgrey;
+        font-size: initial;
+      }
+      .fieldworker:hover {
+        border: none;
+        transition: 2s;
+      }
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 1050;
+        padding-top: 100px;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0, 0, 0, 0.4);
+      }
+      .modal-content {
+        position: relative;
+        background-color: #fefefe;
+        margin: auto;
+        padding: 0;
+        border: 1px solid #888;
+        width: 69%;
+        box-shadow: 0 4px 8px 0 rgb(0 0 0 / 20%), 0 6px 20px 0 rgb(0 0 0 / 19%);
+        animation-name: animatetop;
+        animation-duration: 0.4s;
+        margin-right: 335px;
+        margin-top: 38px;
+      }
+      p.newWorker {
+        font-size: large;
+        margin-left: 702px;
+        margin-top: 12px;
+      }
+      input#PhoneNum {
+        margin-right: 14px;
+      }
+      input#AddressOfFieldWorker {
+        margin-right: 18px;
+      }
+      input#Phone2 {
+        margin-right: 10px;
+      }
+      @keyframes animatetop {
+        from { top: -300px; opacity: 0; }
+        to { top: 0; opacity: 1; }
+      }
+      .close {
+        color: #fffffff7;
+        float: right;
+        font-size: 28px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      .close:hover,
+      .close:focus {
+        color: #00000070;
+        text-decoration: none;
+      }
+      .modal-header {
+        padding: 2px 16px;
+        background-color: #5cb85c;
+        color: #fffffff7;
+      }
+      .modal-body {
+        padding: 2px 16px;
+      }
+      form.formnew {
+        margin-right: 63px;
+        margin-top: 40px;
+        color: #000000b5;
+        font-weight: 700;
+        font-size: initial;
+      }
+      h4.information {
+        margin-top: 56px;
+        font-size: 23px;
+      }
+      input#country {
+        height: 48px;
+        border: outset;
+        border-color: #efebeb;
+        width: 387px;
+      }
+      label.name1 {
+        margin-right: 30px;
+      }
+      label.name2 {
+        margin-right: 32px;
+        margin-top: 4px;
+      }
+      label.phone {
+        margin-right: 40px;
+        margin-top: 25px;
+      }
+      label.address {
+        margin-right: 59px;
+        margin-top: 25px;
+      }
+      label.phone2 {
+        margin-right: 20px;
+        margin-top: 25px;
+      }
+      .success {
+        background-color: #46a049;
+        width: 97px;
+        font-size: 22px;
+      }
+      button.btn.success {
+        color: beige;
+        margin-top: 24px !important;
+        margin-right: 466px;
+      }
+      button#save:hover,
+      button#savefieldworker:hover {
+        background-color: #46a04fc7;
+      }
+      input.namee3 {
+        height: 45px;
+        border: outset;
+        border-color: #efebeb;
+        width: 420px;
+        margin-right: 7px;
+        margin-top: -15px;
+        border-radius: 7px;
+      }
+    </style>
+
+    <!-- Layout wrapper -->
+    <div class="layout-wrapper layout-content-navbar">
+      <div class="layout-container">
+        <!-- Menu -->
+        <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
+          <div class="app-brand demo">
+            <a href="index.php" class="app-brand-link">
+              <span class="app-brand-logo demo"></span>
+              <img class="logo1" src="image/WhatsApp_Image_2023-02-06_at_10.31.40_PM-removebg-preview.png" alt="أغصان" />
+            </a>
+
+            <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
+              <i class="bx bx-chevron-left bx-sm align-middle"></i>
+            </a>
+          </div>
+
+          <!-- حساب المسؤول -->
+          <li class="menu-item" id="admin2">
+            <a href="javascript:void(0);" class="menu-link menu-toggle" id="admin1">
+              <div data-i18n="Misc">حساب المسؤول</div>
+            </a>
+            <ul class="menu-sub" id="aaaa">
+              <li class="menu-item">
+                <a href="accountAdmin.php" class="menu-link" id="a1">
+                  <div data-i18n="Under Maintenance">حسابي</div>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a href="changepassword.php" class="menu-link">
+                  <div data-i18n="Under Maintenance">تغيير كلمة السر</div>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a href="changeemail.php" class="menu-link">
+                  <div data-i18n="Under Maintenance">تغيير البريد الإلكتروني</div>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a href="logout.php" class="menu-link">
+                  <div data-i18n="Under Maintenance">تسجيل الخروج</div>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <ul class="menu-inner py-1">
+            <!-- Dashboard -->
+            <li class="menu-item">
+              <a href="index.php" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-home-circle"></i>
+                <div data-i18n="Analytics">الصفحة الرئيسية</div>
+              </a>
+            </li>
+
+            <!-- الحجوزات -->
+            <li class="menu-item">
+              <a href="javascript:void(0);" class="menu-link menu-toggle">
+                <i class="menu-icon tf-icons bx bx-layout"></i>
+                <div data-i18n="Layouts">الحجوزات</div>
+              </a>
+              <ul class="menu-sub">
+                <li class="menu-button">
+                  <a href="newbooking.php" class="btn btn-outline btn-primary">
+                    <span class="fa fa-plus hidden-sm hidden-xs"></span>
+                    إنشاء حجز جديد
+                  </a>
+                </li>
+                <li class="menu-item">
+                  <a href="today.php" class="menu-link">
+                    <div data-i18n="Without navbar">اليوم</div>
+                  </a>
+                </li>
+                <li class="menu-item">
+                  <a href="tomorrow.php" class="menu-link">
+                    <div data-i18n="Container">غداً</div>
+                  </a>
+                </li>
+                <li class="menu-item">
+                  <a href="future.php" class="menu-link">
+                    <div data-i18n="Fluid">مستقبلاً</div>
+                  </a>
+                </li>
+                <li class="menu-item">
+                  <a href="booking.php" class="menu-link">
+                    <div data-i18n="Blank">كل الحجوزات</div>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <!-- الزبائن -->
+            <li class="menu-item">
+              <a href="javascript:void(0);" class="menu-link menu-toggle">
+                <i class="fa fa-user"></i>
+                <div data-i18n="Account Settings">الزبائن</div>
+              </a>
+              <ul class="menu-sub">
+                <li class="menu-button">
+                  <a class="btn btn-outline btn-primary">
+                    <span class="fa fa-plus hidden-sm hidden-xs"></span>
+                    <button type="button" id="myBtn">إنشاء زبون جديد</button>
+                  </a>
+                </li>
+
+                <!-- Modal إنشاء زبون جديد -->
+                <div id="myModal" class="modal">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <span class="close">&times;</span>
+                      <p class="newcustomer">إنشاء زبون جديد</p>
+                    </div>
+                    <br />
+                    <form method="POST" id="savecustomer_form">
+                      <div class="modal-body">
+                        <div class="form-group" id="customer_type">
+                          <label class="col-md-2 control-label no-padding-right">
+                            النوع<span style="color:#ff0000">*</span>
+                          </label>
+                        </div>
+
+                        <div class="person">
+                          <input type="radio" id="personal" name="drone" value="personal" onclick="openCity(event, 'Paris')" checked />
+                          <label for="personal" class="personal tablinks">شخصي</label>
+                        </div>
+
+                        <div class="jobs">
+                          <input type="radio" id="job" name="drone" value="job" onclick="openCity(event, 'London')" />
+                          <label for="job" class="job tablinks">محترف</label>
+                        </div>
+
+                        <div id="London" class="tabcontent">
+                          <label class="jobname">الإسم التجاري<span style="color:#ff0000">*</span></label>
+                          <input type="text" placeholder="الإسم التجاري الخاص بك" name="tradename" id="tradename" class="namee4" />
+                        </div>
+
+                        <div id="Paris" class="tabcontent"></div>
+
+                        <div class="tit">
+                          <p class="cntct">الإتصال الرئيسي</p>
+                          <i class="fa fa-user fa-lg contact">&nbsp;</i>
+                        </div>
+
+                        <input type="text" placeholder="الإسم الأول" name="fname" id="fname" class="namee" />
+                        <input type="text" placeholder="الإسم الأخير" name="lname" id="lname" class="namee" />
+
+                        <br /><br /><br />
+
+                        <label class="email email2">البريد الإلكتروني</label>
+                        <input type="email" placeholder="البريد الإلكتروني" name="email" id="email" class="namee2" />
+
+                        <br /><br /><br />
+
+                        <label class="email email2">رقم الهاتف<span style="color:#ff0000">*</span></label>
+                        <input type="text" placeholder="رقم الهاتف" name="phone" id="phone" class="namee3" />
+
+                        <br />
+                        <hr width="contain" />
+
+                        <div class="tit">
+                          <p class="cntct">عنوان وصول الفواتير</p>
+                        </div>
+
+                        <label class="country">الدولة<span style="color:#ff0000">*</span></label>
+                        <input type="text" placeholder="الدولة المقيم فيها" name="country" id="country" class="namee3" />
+                        <br /><br />
+
+                        <label class="Region">الولاية / المنطقة<span style="color:#ff0000">*</span></label>
+                        <input type="text" placeholder="المنطقة المقيم فيها" name="city" id="city" class="namee3" />
+
+                        <div class="save">
+                          <button type="submit" class="btn success" id="save" name="save">حفظ</button>
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+
+                <li class="menu-item">
+                  <a href="search_customer.php" class="menu-link">
+                    <div data-i18n="Account">كل الزبائن</div>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <!-- التقويم -->
+            <li class="menu-item">
+              <a href="calendar.html" class="menu-link">
+                <i class="fa fa-calendar"></i>
+                <div data-i18n="Basic">التقويم</div>
+              </a>
+            </li>
+
+            <!-- الموظفين -->
+            <li class="menu-item active">
+              <a href="allfieldworker.php" class="menu-link">
+                <i class="fa fa-user" id="worker"></i>
+                <div data-i18n="Basic">الموظفين</div>
+              </a>
+            </li>
+
+            <!-- البريد الإلكتروني -->
+            <li class="menu-item">
+              <a href="javascript:void(0);" class="menu-link menu-toggle">
+                <i class="fa fa-envelope"></i>
+                <div data-i18n="
