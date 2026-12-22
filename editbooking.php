@@ -2,7 +2,7 @@
 <div class="layout-wrapper layout-content-navbar">
   <div class="layout-container">
     <?php
-    $con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+    $con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
     if (!$con) {
         die('فشل الاتصال بقاعدة البيانات: ' . mysqli_connect_error());
     }

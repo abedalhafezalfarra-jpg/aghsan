@@ -59,7 +59,7 @@
                     </thead>
                     <tbody>
                       <?php
-                      $con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+                      $con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
                       $sql = "SELECT * FROM services";
                       $result = mysqli_query($con, $sql);
                       while ($row = mysqli_fetch_array($result)) {

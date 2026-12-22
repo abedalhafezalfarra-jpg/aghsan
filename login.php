@@ -41,7 +41,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_SESSION['business_name'] = $user['business_name'] ?? '';
 
             if ($user['role'] === 'admin') {
-                header('Location: elham/html/index.php');
+                header('Location: admin/html/index.php');
                 exit;
             } elseif ($user['role'] === 'fieldworker') {
                 header('Location: fieldworker_dashboard.php');

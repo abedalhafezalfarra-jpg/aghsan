@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-$con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+$con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
 if (!$con) {
     die('فشل الاتصال بقاعدة البيانات: ' . mysqli_connect_error());
 }
@@ -48,8 +48,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>تغيير كلمة السر</title>
-    <link rel="stylesheet" href="/projectgraduationNew/elham/assets/vendor/css/core.css">
-    <link rel="stylesheet" href="/projectgraduationNew/elham/assets/vendor/css/theme-default.css">
+    <link rel="stylesheet" href="/projectgraduationNew/admin/assets/vendor/css/core.css">
+    <link rel="stylesheet" href="/projectgraduationNew/admin/assets/vendor/css/theme-default.css">
 </head>
 
 <body class="login">

@@ -72,7 +72,7 @@
                   </thead>
                   <tbody>
                     <?php
-                    $con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');$sql = "SELECT * FROM users";
+                    $con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');$sql = "SELECT * FROM users";
                     $result = mysqli_query($con,$sql);
                     if ($result && mysqli_num_rows($result) > 0) {
                       while ($row = mysqli_fetch_array($result)) {

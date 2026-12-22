@@ -1,5 +1,5 @@
 <?php
-$con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+ $con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
 if (!$con) {
     die('فشل الاتصال بقاعدة البيانات: ' . mysqli_connect_error());
 }

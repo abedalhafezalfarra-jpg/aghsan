@@ -113,7 +113,7 @@
           </thead>
           <tbody>
 <?php
-$con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+$con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
 $today = date('Y-m-d');
 $sql = "SELECT * FROM bookings WHERE DATE(start_datetime) = '$today'";
 $result = mysqli_query($con, $sql);

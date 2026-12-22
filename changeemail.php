@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-$con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+$con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
 if (!$con) {
     die('فشل الاتصال بقاعدة البيانات: ' . mysqli_connect_error());
 }
@@ -30,7 +30,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['email'], $_POST['newe
             $update_sql = "UPDATE `users` SET `email` = '$newemail_safe' WHERE `email` = '$email_safe'";
             if (mysqli_query($con, $update_sql)) {
                 $message = 'تم تغيير الإيميل بنجاح!';
-                $redirect_url = '/projectgraduationNew/elham/html/accountAdmin.php';
+                $redirect_url = '/projectgraduationNew/admin/html/accountAdmin.php';
             } else {
                 $message = 'حدث خطأ أثناء تحديث الإيميل: ' . mysqli_error($con);
             }
@@ -48,8 +48,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['email'], $_POST['newe
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>تغيير البريد الإلكتروني</title>
-    <link rel="stylesheet" href="/projectgraduationNew/elham/assets/vendor/css/core.css">
-    <link rel="stylesheet" href="/projectgraduationNew/elham/assets/vendor/css/theme-default.css">
+    <link rel="stylesheet" href="/projectgraduationNew/admin/assets/vendor/css/core.css">
+    <link rel="stylesheet" href="/projectgraduationNew/admin/assets/vendor/css/theme-default.css">
     <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
 </head>
 

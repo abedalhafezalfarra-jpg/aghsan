@@ -1,6 +1,6 @@
 <?php
 session_start();
-$con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+ $con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
 
 if (!$con) {
     echo "Connection failed: " . mysqli_connect_error();

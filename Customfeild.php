@@ -64,7 +64,7 @@
                     </thead>
                     <tbody>
                       <?php
-                      $con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+                      $con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
                       if ($con) {
                         mysqli_set_charset($con, 'utf8mb4');
                         $sql = "SELECT * FROM `custom_fields` ORDER BY `id` DESC";

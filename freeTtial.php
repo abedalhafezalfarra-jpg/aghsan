@@ -6,6 +6,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>أغصان - إنشاء حساب تجريبي مجاني</title>
     <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .freeTrial .np {
+        background-color: rgba(15, 66, 41, 0.52) !important;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        color: #ffffff !important;
+        padding: 26px 22px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+      }
+      .freeTrial .np a,
+      .freeTrial .np p,
+      .freeTrial .np h1,
+      .freeTrial .np span {
+        color: #ffffff !important;
+      }
+      .freeTrial #register_form .field-control {
+        display: block;
+        width: 75% !important;
+        max-width: 100%;
+        height: 44px !important;
+        line-height: 1.4 !important;
+        margin: 0 auto 12px auto !important;
+        padding: 10px 14px !important;
+        box-sizing: border-box !important;
+        background-color: rgba(255, 255, 255, 0.92) !important;
+        color: #1f2937 !important;
+        border: 1px solid rgba(255, 255, 255, 0.7) !important;
+        border-radius: 8px !important;
+        font-size: 14px !important;
+        font-family: inherit !important;
+        opacity: 1 !important;
+      }
+      .freeTrial #register_form input::placeholder {
+        color: #52606d !important;
+      }
+      .freeTrial #register_form p {
+        width: 75%;
+        margin: 6px auto 12px auto;
+        text-align: right;
+      }
+    </style>
     <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
   </head>
   <body class="freeTrial">
@@ -16,10 +59,10 @@
         <br /><br />
         <div class="n">
           <form method="POST" id="register_form">
-            <input type="text" placeholder="الاسم الأول" name="fname" id="fname" style="width: 75%;" />
-            <input type="text" placeholder="الاسم الثاني" name="lname" id="lname" style="width: 75%;" />
-            <input type="email" placeholder="الإيميل" name="email" id="email" style="width: 75%;" />
-            <input type="password" placeholder="كلمة السر" name="password" id="password" style="width: 75%;" />
+            <input type="text" placeholder="الاسم الأول" name="fname" id="fname" class="field-control" />
+            <input type="text" placeholder="الاسم الثاني" name="lname" id="lname" class="field-control" />
+            <input type="email" placeholder="الإيميل" name="email" id="email" class="field-control" />
+            <input type="password" placeholder="كلمة السر" name="password" id="password" class="field-control" />
 
             <p>
               يجب أن تتكون كلمة المرور الخاصة بك من 8 أحرف على الأقل، وتحتوي على رقم واحد على الأقل، وتحتوي على مزيج من الأحرف الكبيرة والصغيرة
@@ -29,13 +72,13 @@
               placeholder="تأكيد كلمة المرور"
               name="confirmpassword"
               id="confirm_password"
-              style="width: 75%; color: dimgrey;"
+              class="field-control"
             />
             <div style="margin-top: 7px;" id="CheckPasswordMatch"></div>
 
-            <input type="text" placeholder="اسم العمل" name="industryName" id="industryName" style="width: 75%;" />
+            <input type="text" placeholder="اسم العمل" name="industryName" id="industryName" class="field-control" />
 
-            <select name="typeOFindustry" id="typeOFindustry" style="color: dimgrey;">
+            <select name="typeOFindustry" id="typeOFindustry" class="field-control">
               <option value="">نوع النشاط</option>
               <option value="education">التعليم</option>
               <option value="cleaning">التنظيف</option>
@@ -45,7 +88,7 @@
               <option value="industry">الصناعة</option>
             </select>
 
-            <select name="teamSize" id="teamSize" style="color: dimgrey;">
+            <select name="teamSize" id="teamSize" class="field-control">
               <option value="">حجم الفريق</option>
               <option value="justMe">أنا فقط</option>
               <option value="1-5">1-5</option>
@@ -54,7 +97,7 @@
               <option value="20-50">20-50</option>
             </select>
 
-            <select name="average_monthly_revenue" id="average_monthly_revenue" style="color: dimgrey;">
+            <select name="average_monthly_revenue" id="average_monthly_revenue" class="field-control">
               <option value="">معدل الايرادات شهرياً</option>
               <option value="$0 - $5,000">$0 - $5,000</option>
               <option value="$5,001 - $10,000">$5,001 - $10,000</option>
@@ -64,7 +107,7 @@
               <option value="$100,000+">$100,000+</option>
             </select>
 
-            <select name="country_id" id="country_id" style="color: dimgrey;">
+            <select name="country_id" id="country_id" class="field-control">
               <option value="">الدولة</option>
               <option value="12">افغانستان</option>
               <option value="258">جزر آلاند</option>
@@ -304,7 +347,7 @@
               <option value="257">Zimbabwe</option>
             </select>
 
-            <input type="text" placeholder="رقم الهاتف" name="phoneNum" id="phoneNum" style="width: 75%; color: dimgrey;" />
+            <input type="text" placeholder="رقم الهاتف" name="phoneNum" id="phoneNum" class="field-control" />
 
             <br />
             <p>أنا لست روبوت <input type="checkbox" id="check" /></p>

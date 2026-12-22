@@ -112,7 +112,7 @@
           </thead>
           <tbody>
            <?php
-$con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+$con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
 $tomorrow = date('Y-m-d', strtotime('+1 day'));
 $sql = "SELECT * FROM bookings WHERE DATE(start_datetime) = '$tomorrow'";
 $result = mysqli_query($con, $sql);

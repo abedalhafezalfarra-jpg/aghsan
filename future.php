@@ -113,7 +113,7 @@
           <tbody>
             <?php
             
-    $con = mysqli_connect('localhost', 'root', '', 'aghsan.sql');
+    $con = mysqli_connect('127.0.0.1', 'root', '', 'aghsan.sql');
        $after_tomorrow = date('Y-m-d', strtotime('+2 days'));
 $sql = "SELECT * FROM bookings WHERE DATE(start_datetime) >= '$after_tomorrow'";
 $result = mysqli_query($con, $sql);
