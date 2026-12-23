@@ -1,11 +1,17 @@
 <?php
 // config/db.php
-$host = '127.0.0.1';
-$dbname = 'aghsan.sql';
-$username = 'root';
-$password = '';
+if ($_SERVER['SERVER_NAME'] === 'localhost' || $_SERVER['SERVER_NAME'] === '127.0.0.1') {
+    $host = 'localhost';
+    $dbname = 'aghsan.sql';
+    $username = 'root';
+    $password = '';
+} else {
+    $host = 'sql209.infinityfree.com';
+    $dbname = 'if0_43604047_aghsan';
+    $username = 'if0_43604047';
+    $password = 'Abed8085724';
+}
 $charset = 'utf8mb4';
-
 $dsn = "mysql:host={$host};dbname={$dbname};charset={$charset}";
 $options = [
     PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
