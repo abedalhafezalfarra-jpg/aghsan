@@ -11,7 +11,7 @@ function is_logged_in(): bool {
 function redirect_by_role(string $role): void {
     switch ($role) {
         case 'admin':
-            header('Location: elham/html/index.php');
+            header('Location: admin/html/index.php');
             exit;
         case 'fieldworker':
             header('Location: fieldworker_dashboard.php');
